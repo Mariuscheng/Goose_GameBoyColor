@@ -1,0 +1,3 @@
+// Goose-GameBoy 原生 C 音訊串流設定 (Windows winmm 立體聲 44100Hz 串流)
+c_sources = ["frontend/audio_stream.c"];
+c_libs_windows = ["winmm"];

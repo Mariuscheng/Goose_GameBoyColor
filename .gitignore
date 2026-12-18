@@ -1,0 +1,33 @@
+# Compiled binaries & build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.pdb
+*.lib
+*.exp
+*.ilk
+.goose_cache/
+
+# Game Boy ROMs, saves & save states
+roms/
+*.gb
+*.gbc
+*.sav
+*.state
+
+# Screenshots & local test outputs
+screenshot.png
+out.png
+reference.png
+rust_gb_usSsVj0lkd.png
+
+# Local Rust reference project
+Rust_GameBoy/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
